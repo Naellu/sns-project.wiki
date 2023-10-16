@@ -1,1 +1,1 @@
-sns-project의 wiki 항목입니다
+SNS 프로젝트를 구상중입니다
